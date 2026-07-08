@@ -1,0 +1,5 @@
+# Created at 2569-07-08T20:15:59.687
+Boot Manifest-JAR contains absolute paths in classpath 'D:\Users\kitikon\eclipse-workspace\selenium-test\Selenium\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
